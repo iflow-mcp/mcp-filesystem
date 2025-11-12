@@ -1,5 +1,5 @@
 {
-  "name": "filesystem",
+  "name": "@iflow-mcp/mcp-filesystem",
   "version": "0.0.1",
   "description": "filesystem MCP server",
   "type": "module",
